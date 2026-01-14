@@ -1,0 +1,51 @@
+[
+  {
+    "Id": "1",
+    "City": "San Fransisco",
+    "State": "California",
+    "Temp": 88,
+    "Weather": "Foggy",
+    "Timestamp": "2025-11-25T12:00:00Z"
+  },
+  {
+    "Id": "2",
+    "City": "Atlanta",
+    "State": "Georgia",
+    "Temp": 70,
+    "Weather": "Cloudy",
+    "Timestamp": "2025-11-25T12:00:00Z"
+
+  },
+  {
+    "Id": "3",
+    "City": "Dallas",
+    "State": "Texas",
+    "Temp": 90,
+    "Weather": "Sunny",
+    "Timestamp": "2025-11-25T12:00:00Z"
+  },
+  {
+    "Id": "4",
+    "City": "New York City",
+    "State": "New York",
+    "Temp": 68,
+    "Weather": "Sunny",
+    "Timestamp": "2025-11-25T12:00:00Z"
+  },
+  {
+    "Id": "5",
+    "City": "Detroit",
+    "State": "Michigan",
+    "Temp": 60,
+    "Weather": "Overcast",
+    "Timestamp": "2025-11-25T12:00:00Z"
+  },
+  {
+    "Id": "6",
+    "City": "Tampa",
+    "State": "Florida",
+    "Temp": 80,
+    "Weather": "Sunny",
+    "Timestamp": "2025-11-25T12:00:00Z"
+  }
+]

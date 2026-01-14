@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "id": "101",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "price": 450,
+      "rating": 4.7
+    }
+  ]
+}
